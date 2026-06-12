@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=Outfit:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 @plugin "@tailwindcss/typography";
@@ -74,64 +74,64 @@
   --elevate-1: rgba(0,0,0, .03);
   --elevate-2: rgba(0,0,0, .08);
 
-  /* Warm, airy, natural palette */
+  /* Warm, airy palette with accents pulled from the logo */
   --background: 40 33% 98%;      /* Warm off-white #faf8f5 */
   --foreground: 210 11% 15%;     /* Charcoal */
-  --border: 35 15% 90%;          /* Soft taupe border */
+  --border: 28 45% 90%;          /* Soft peach border */
   
   --card: 0 0% 100%;             /* White cards */
   --card-foreground: 210 11% 15%;
-  --card-border: 35 15% 90%;
+  --card-border: 28 45% 90%;
 
   --sidebar: 40 33% 98%;
   --sidebar-foreground: 210 11% 15%;
-  --sidebar-border: 35 15% 90%;
-  --sidebar-primary: 120 15% 45%;
+  --sidebar-border: 28 45% 90%;
+  --sidebar-primary: 28 100% 50%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 35 25% 92%;
+  --sidebar-accent: 335 100% 96%;
   --sidebar-accent-foreground: 210 11% 15%;
   --sidebar-ring: 120 15% 45%;
 
   --popover: 0 0% 100%;
   --popover-foreground: 210 11% 15%;
-  --popover-border: 35 15% 90%;
+  --popover-border: 28 45% 90%;
 
-  --primary: 120 15% 45%;        /* Soft Sage Green */
+  --primary: 28 100% 50%;        /* Logo orange */
   --primary-foreground: 0 0% 100%;
 
-  --secondary: 35 25% 92%;       /* Warm Cream */
+  --secondary: 335 100% 96%;     /* Soft logo pink tint */
   --secondary-foreground: 210 11% 15%;
 
-  --muted: 35 15% 90%;
+  --muted: 28 35% 91%;
   --muted-foreground: 210 11% 40%;
 
-  --accent: 35 25% 92%;
+  --accent: 335 88% 52%;         /* Logo pink */
   --accent-foreground: 210 11% 15%;
 
   --destructive: 0 84.2% 60.2%;
   --destructive-foreground: 210 40% 98%;
 
   --input: 35 15% 90%;
-  --ring: 120 15% 45%;
-  --chart-1: 120 15% 45%;
-  --chart-2: 35 25% 92%;
+  --ring: 335 88% 52%;
+  --chart-1: 28 100% 50%;
+  --chart-2: 335 88% 52%;
   --chart-3: 210 11% 15%;
-  --chart-4: 35 15% 90%;
+  --chart-4: 28 45% 90%;
   --chart-5: 40 33% 98%;
 
   --app-font-sans: 'DM Sans', sans-serif;
-  --app-font-serif: 'Outfit', sans-serif; /* Using Outfit for headings as serif placeholder */
+  --app-font-serif: 'Fraunces', serif;
   --app-font-mono: Menlo, monospace;
   --radius: 0.5rem;
 
-  --shadow-2xs: 0px 2px 0px 0px hsl(35 15% 90% / 0.3);
-  --shadow-xs: 0px 2px 0px 0px hsl(35 15% 90% / 0.3);
-  --shadow-sm: 0px 2px 4px -1px hsl(35 15% 90% / 0.3);
-  --shadow: 0px 4px 6px -1px hsl(35 15% 90% / 0.2);
-  --shadow-md: 0px 6px 12px -2px hsl(35 15% 90% / 0.15);
-  --shadow-lg: 0px 10px 15px -3px hsl(35 15% 90% / 0.1);
-  --shadow-xl: 0px 20px 25px -5px hsl(35 15% 90% / 0.1);
-  --shadow-2xl: 0px 25px 50px -12px hsl(35 15% 90% / 0.25);
+  --shadow-2xs: 0px 2px 0px 0px hsl(28 80% 70% / 0.18);
+  --shadow-xs: 0px 2px 0px 0px hsl(28 80% 70% / 0.18);
+  --shadow-sm: 0px 2px 4px -1px hsl(28 80% 70% / 0.18);
+  --shadow: 0px 4px 6px -1px hsl(28 80% 70% / 0.14);
+  --shadow-md: 0px 6px 12px -2px hsl(335 80% 70% / 0.12);
+  --shadow-lg: 0px 10px 15px -3px hsl(335 80% 70% / 0.1);
+  --shadow-xl: 0px 20px 25px -5px hsl(335 80% 70% / 0.1);
+  --shadow-2xl: 0px 25px 50px -12px hsl(335 80% 70% / 0.18);
   --tracking-normal: 0em;
   --spacing: 0.25rem;
 

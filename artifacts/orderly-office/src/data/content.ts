@@ -1,87 +1,257 @@
+export const images = {
+  logo: "https://www.orderlyofficeandhome.co.uk/wp-content/uploads/2024/06/Orderly-Office-and-Home-Logo-300x119.-.png",
+  hero: "https://www.orderlyofficeandhome.co.uk/wp-content/uploads/2026/05/Orderly-Office-and-Home-Amanda-Manson.-Header-image.-Home-Organising-in-Manchester-0526.png",
+  amandaSeated: "https://www.orderlyofficeandhome.co.uk/wp-content/uploads/2026/05/Amanda-Manson-Orderly-Office-and-Home-seated.jpg",
+  amandaShelves: "https://www.orderlyofficeandhome.co.uk/wp-content/uploads/2026/05/Amanda-Manson-Orderly-Office-and-Home-sorting-items-on-shelves-1-200x300.jpg",
+  problemAreas: "https://www.orderlyofficeandhome.co.uk/wp-content/uploads/2026/05/Orderly-Office-and-Home.-Amanda-Manson.-Problem-areas-200x300.jpg",
+  media: {
+    hammonds: "https://www.orderlyofficeandhome.co.uk/wp-content/uploads/2019/10/hammonds-260x185.png",
+    ikea: "https://www.orderlyofficeandhome.co.uk/wp-content/uploads/2019/10/Ikea-260x185.png",
+    houseBeautiful: "https://www.orderlyofficeandhome.co.uk/wp-content/uploads/2019/10/house-beautiful-260x185.png",
+    idealHome: "https://www.orderlyofficeandhome.co.uk/wp-content/uploads/2019/10/ideal-home-show-260x185.png",
+    fiftyPlus: "https://www.orderlyofficeandhome.co.uk/wp-content/uploads/2019/10/50-Plus-Magazine-260x185.png",
+    musicMagpie: "https://www.orderlyofficeandhome.co.uk/wp-content/uploads/2019/10/music-magpie-260x185.png",
+  },
+};
+
 export const content = {
   businessName: "Orderly Office and Home",
-  organiser: "Amanda",
+  organiser: "Amanda Manson",
   phone: "07754 069829",
   email: "amanda@orderlyofficeandhome.co.uk",
-  location: "Based in Sale, M33, South Manchester / Cheshire",
-  coverageArea: "Manchester city centre and surrounding areas including Hale, Bowdon, Altrincham, Timperley, Wilmslow, Sale, Stretford, Urmston, Didsbury, Chorlton, Stockport, Prestbury, Macclesfield and more. Travel charge may apply for locations more than 15 miles from Sale, M33.",
+  location: "Based in Sale, M33, South Manchester",
+  coverageArea: "Manchester city centre and surrounding areas including Hale, Bowdon, Altrincham, Timperley, Wilmslow, Sale, Stretford, Urmston, Didsbury, Chorlton, Stockport, Prestbury, Macclesfield and more. A travel charge may apply for locations more than 15 miles from Sale, M33.",
+  discoveryCallUrl: "https://tidycal.com",
+  freeGuidesUrl: "https://www.orderlyofficeandhome.co.uk/work-with-me/free-resources/",
   social: {
     instagram: "https://www.instagram.com/orderlyofficeandhome/",
-    facebook: "https://www.facebook.com/OrderlyOfficeandHome"
+    facebook: "https://www.facebook.com/OrderlyOfficeandHome",
+    linkedin: "https://www.linkedin.com/",
+    youtube: "https://www.youtube.com/",
   },
+  outcomes: ["Supported", "Heard", "Empowered", "Relieved", "Calm"],
   services: [
     {
       id: "home-organising",
       title: "Home Decluttering & Organising",
-      shortDescription: "Restore calm order and create a less chaotic space that's easy to maintain.",
-      description: "Any room: spare bedroom, kitchen, playroom, or the whole house. My goal is to help you restore calm order and create a less chaotic space that's easy to maintain long-term.",
-      icon: "Home"
+      shortDescription: "Restore calm order and create a space that's easy to maintain.",
+      description: "Any room — spare bedroom, kitchen, playroom, loft, or the whole house. Working alongside you at your pace, I help you make confident decisions about your belongings and create a home that feels lighter, calmer, and easier to live in every day.",
+      icon: "Home",
+      benefits: [
+        "Hands-on sorting and decluttering support",
+        "Storage solutions tailored to your space",
+        "Decision support — you always choose what stays",
+        "Systems you can actually maintain long-term",
+      ],
     },
     {
       id: "office-organising",
-      title: "Office Organising",
-      shortDescription: "Acts as impartial eyes to make your business more efficient.",
-      description: "For home offices and corporate spaces. I help manage paperwork, computer files, and filing systems, acting as impartial eyes to make your workspace more efficient.",
-      icon: "Briefcase"
+      title: "Office Decluttering & Organising",
+      shortDescription: "Clear the chaos and make your workspace genuinely efficient.",
+      description: "For home offices, small businesses, and corporate spaces. I help you manage paperwork, digital files, and physical storage — acting as a fresh pair of impartial eyes to make your workspace more productive and less stressful.",
+      icon: "Briefcase",
+      benefits: [
+        "Office decluttering and reorganisation",
+        "Filing and document management systems",
+        "Workflow and storage planning",
+        "ADHD-friendly organisational approaches",
+      ],
     },
     {
       id: "paperwork",
       title: "Paperwork & Filing",
       shortDescription: "Tackle paper clutter and set up easy-to-use filing systems.",
-      description: "Overwhelmed by paper clutter or digital files? I help you sort through the mess, set up logical filing systems, and ensure you can always find the documents you need.",
-      icon: "Files"
+      description: "Overwhelmed by paper clutter or digital files? I help you sort through the mess, set up logical filing systems, and ensure you can always find the documents you need — whether at home or in the office.",
+      icon: "Files",
+      benefits: [
+        "Sort through backlogs of paper and post",
+        "Set up clear, logical filing systems",
+        "Advice on what to keep and what to shred",
+        "Digital filing guidance if needed",
+      ],
     },
     {
       id: "moving-support",
       title: "Home Moving Support",
       shortDescription: "Reduce the stress of moving with pre-move prep and unpacking.",
-      description: "Moving house is one of the most stressful life events. I offer bespoke support, including pre-move decluttering and preparation, move day assistance, and unpacking at your new home.",
-      icon: "Truck"
+      description: "Moving house is one of the most stressful life events. I offer bespoke support throughout the process — including pre-move decluttering so you only take what you love, and unpacking support so your new home feels settled faster.",
+      icon: "Truck",
+      benefits: [
+        "Pre-move decluttering to reduce what you move",
+        "Packing guidance and support",
+        "Unpacking and organising at your new home",
+        "Bespoke support matched to your needs",
+      ],
     },
     {
-      id: "senior-downsizing",
-      title: "Senior Move Management",
-      shortDescription: "Sensitive and patient support for seniors downsizing.",
-      description: "As a Senior Move Partner with The Senior Move Partnership, I specialise in helping seniors downsize and move home. I take a sensitive, patient, and completely non-judgemental approach.",
-      icon: "Heart"
+      id: "downsizing",
+      title: "Downsizing & Senior Support",
+      shortDescription: "Patient, sensitive support for one of life's biggest transitions.",
+      description: "As a Senior Move Partner with The Senior Move Partnership, I specialise in helping older adults and their families navigate downsizing and home moves. I take an unhurried, compassionate, and completely non-judgemental approach to what can be an emotionally challenging process.",
+      icon: "Heart",
+      benefits: [
+        "Sensitive help with decades of accumulated belongings",
+        "Working at your pace — never rushed",
+        "Coordination with family members where helpful",
+        "Registered Senior Move Partner",
+      ],
     },
     {
       id: "remote-support",
-      title: "Remote Support",
-      shortDescription: "Online accountability and guidance without an in-person visit.",
-      description: "Need guidance and accountability but prefer to work alone? I offer online support sessions to help you set goals and stay on track with your decluttering projects.",
-      icon: "Laptop"
-    }
+      title: "Virtual & Remote Support",
+      shortDescription: "Online accountability and guidance from the comfort of your home.",
+      description: "Need guidance and a gentle push to get started, but prefer to work through things yourself? I offer virtual sessions via video call where we can plan your project, tackle specific areas together on screen, and keep you motivated and on track.",
+      icon: "Laptop",
+      benefits: [
+        "Flexible video call sessions",
+        "Goal-setting and action planning",
+        "Accountability check-ins",
+        "Great for clients outside the Manchester area",
+      ],
+    },
   ],
   testimonials: [
     {
-      text: "Amanda transformed my spare room from a dumping ground into a beautiful, usable space. I couldn't believe the difference. She was so calm and never made me feel bad about the state it was in. I'd recommend her to anyone.",
-      author: "Sarah M."
+      text: "Amanda helped me to identify the cause of my clutter and gave me simple and easy solutions to help me organise my space.",
+      author: "CD",
+      role: "Busy working mum, Manchester",
+      category: "home",
     },
     {
-      text: "I was drowning in paperwork and couldn't find anything. Amanda sorted my home office in one session and set up a system I can actually maintain. Brilliant.",
-      author: "David T."
+      text: "Thanks so much for today. I feel much better about the space. My daughter came home from school and wanted to do her homework on her clutter free desk area.",
+      author: "Rebecca",
+      role: "Homeworker, Altrincham",
+      category: "home",
     },
     {
-      text: "Moving house is incredibly stressful. Amanda helped me sort and pack and was a reassuring presence throughout. I couldn't have done it without her.",
-      author: "Jane R."
+      text: "Thank you for a really useful session. It gave me positive energy and strategies to help tackle the clutter around the house.",
+      author: "C",
+      role: "Busy mum, Monton",
+      category: "home",
     },
     {
-      text: "Amanda helped my elderly mother downsize from her home of 40 years. She was incredibly patient and sensitive — exactly what was needed. We can't thank her enough.",
-      author: "Mark H."
+      text: "Amanda helped me to prepare to have an extension by clearing out the loft. She arrived on time very well prepared and ready to get stuck in!!",
+      author: "Deborah",
+      role: "Teacher, Sale",
+      category: "home",
     },
     {
-      text: "I finally feel in control of my home again. Three sessions with Amanda and everything has a place. The difference to my mental health has been remarkable.",
-      author: "Claire B."
-    }
+      text: "Amanda can turn her hand to anything, and is not afraid to get stuck in. I would highly recommend her to anyone.",
+      author: "David",
+      role: "Homeowner, Salford",
+      category: "home",
+    },
+    {
+      text: "The children are noticeably calmer, playing better together and really enjoying their 'new' playroom.",
+      author: "Mrs R",
+      role: "Mum of 3, Altrincham",
+      category: "home",
+    },
+    {
+      text: "Her friendly and supportive approach is reassuring and my organising session lived up to and beyond my expectations.",
+      author: "Sarah",
+      role: "Small business owner, Poynton",
+      category: "office",
+    },
+    {
+      text: "You came into my world discreetly with no uniform or car logo, showed how naturally organised you truly are.",
+      author: "KT",
+      role: "Chester",
+      category: "office",
+    },
+    {
+      text: "The entire experience was coordinated & efficient from beginning to end. We would thoroughly recommend.",
+      author: "Heather",
+      role: "Office Manager, Altrincham",
+      category: "office",
+    },
+    {
+      text: "Amanda provided a detailed plan for streamlining our office, systems and documents. I would recommend Amanda without question.",
+      author: "James",
+      role: "Fluid Bars, Manchester",
+      category: "office",
+    },
+    {
+      text: "Amanda helped me to go through the clutter of papers and other things in my office that shouldn't have been there.",
+      author: "HG",
+      role: "Homeworker, Stretford",
+      category: "office",
+    },
+    {
+      text: "Within 10 minutes, Amanda had helped me establish a clear action plan. She is a joy to work with.",
+      author: "KS",
+      role: "Business owner, Hale",
+      category: "office",
+    },
+    {
+      text: "Sometimes you can't see the woods for the trees and you need someone to come along with a chainsaw! Amanda did.",
+      author: "SR",
+      role: "Small business owner, Stockport",
+      category: "office",
+    },
   ],
-  pricing: [
-    "Gift Vouchers available: £120 for a 3-hour session",
-    "Sessions include removal of unwanted items to a local charity shop (1 car-load per session, subject to size and condition)",
-    "Waste removal is client's responsibility",
-    "Weekend and evening appointments available by arrangement (may incur additional fee)",
-    "Discounted rates when booking 10+ hours across 2+ sessions within 30 days",
-    "Travel charge may apply for locations more than 15 miles from Sale, M33",
-    "Deposit required to secure your booking"
-  ]
+  pricing: {
+    session: {
+      title: "Organising Session",
+      price: "£140",
+      duration: "up to 3 hours",
+      description: "Hands-on decluttering, sorting, and reorganising in your home or office.",
+      includes: [
+        "Up to 3 hours of hands-on support",
+        "Charity bags, labels & containers supplied",
+        "One car-load to charity on the day",
+        "Non-judgemental, confidential service",
+        "Evening & weekend slots available",
+      ],
+    },
+    discovery: {
+      title: "Discovery Call",
+      price: "Free",
+      duration: "30 minutes",
+      description: "A relaxed, no-obligation chat by phone or video to discuss your needs and goals.",
+      includes: [
+        "Phone, FaceTime, or WhatsApp video",
+        "Discuss your goals and challenges",
+        "No pressure, no commitment",
+        "Book via the online scheduler",
+      ],
+    },
+    voucher: {
+      title: "Gift Voucher",
+      price: "£140",
+      duration: "3-hour session",
+      description: "Give the gift of a calmer, more organised home to someone you love.",
+      includes: [
+        "Valid for a full 3-hour session",
+        "Redeemable in Manchester & Cheshire",
+        "Perfect for a life event or birthday",
+        "Posted or sent digitally",
+      ],
+    },
+    notes: [
+      "A deposit is required to secure your booking.",
+      "Travel charges may apply for locations more than 15 miles from Sale, M33.",
+      "Weekend and evening appointments are available and may incur an additional fee.",
+      "Discounted rates available when booking 10+ hours across multiple sessions within 30 days.",
+      "Waste removal beyond one charity car-load remains the client's responsibility.",
+    ],
+  },
+  credentials: [
+    "Accredited member of APDO since 2012",
+    "Adheres to the APDO Code of Ethics",
+    "Public Liability & Professional Indemnity Insurance",
+    "Enhanced DBS checked",
+    "ICO registered (Data Protection)",
+    "Dementia Friend registered",
+    "Senior Move Partner — The Senior Move Partnership",
+    "Arrives in unmarked car, plain clothing — total discretion",
+  ],
+  mediaFeatures: [
+    { name: "Hammonds", logo: images.media.hammonds },
+    { name: "IKEA", logo: images.media.ikea },
+    { name: "House Beautiful", logo: images.media.houseBeautiful },
+    { name: "Ideal Home Show", logo: images.media.idealHome },
+    { name: "50 Plus Magazine", logo: images.media.fiftyPlus },
+    { name: "Music Magpie", logo: images.media.musicMagpie },
+  ],
 };

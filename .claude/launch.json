@@ -1,0 +1,15 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "orderly-office",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["--filter", "@workspace/orderly-office", "dev"],
+      "port": 5174,
+      "env": {
+        "PORT": "5174",
+        "BASE_PATH": "/"
+      }
+    }
+  ]
+}
